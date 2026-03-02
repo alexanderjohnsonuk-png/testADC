@@ -1,0 +1,2 @@
+source /Users/alexjohnson/Code/testADC/build/bootloader/gdbinit/symbols
+source /Users/alexjohnson/Code/testADC/build/bootloader/gdbinit/connect

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/alexjohnson/Code/testADC/build/CMakeFiles/bootloader
+/Users/alexjohnson/Code/testADC/build/CMakeFiles/bootloader.rule
+/Users/alexjohnson/Code/testADC/build/CMakeFiles/bootloader-complete.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/alexjohnson/Code/testADC/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
